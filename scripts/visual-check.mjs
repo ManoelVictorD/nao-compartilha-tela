@@ -17,7 +17,7 @@ import { PNG } from 'pngjs';
 import { createServer } from 'node:http';
 import { closeSync, existsSync, fstatSync, mkdirSync, openSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { dirname, extname, join } from 'node:path';
+import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -34,9 +34,21 @@ const TIPOS = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 
 function servir() {
   const servidor = createServer((req, res) => {
-    const caminho = decodeURIComponent((req.url ?? '/').split('?')[0]);
+    let caminho;
+    try {
+      caminho = decodeURIComponent((req.url ?? '/').split('?')[0]);
+    } catch {
+      res.writeHead(404); res.end('não encontrado'); return;
+    }
     const rel = caminho.replace(/^\/nao-compartilha-tela\//, '/');
-    const arquivo = join(dist, rel === '/' ? 'index.html' : rel);
+    // Contenção obrigatória: normaliza com resolve e só serve dentro de
+    // dist/ — traversal (../, %2e%2e, absoluto) cai em 404, nunca lê fora.
+    const distRaiz = resolve(dist);
+    const relLimpo = rel === '/' ? '/index.html' : (rel.startsWith('/') ? rel : `/${rel}`);
+    const arquivo = resolve(distRaiz, `.${relLimpo}`);
+    if (arquivo !== distRaiz && !arquivo.startsWith(distRaiz + sep)) {
+      res.writeHead(404); res.end('não encontrado'); return;
+    }
     let fd;
     try {
       fd = openSync(arquivo, 'r');

@@ -20,7 +20,9 @@ export default function App() {
   const [tela, setTela] = useState<Tela>('inicio');
   const [jogo, setJogo] = useState<EstadoJogo | null>(null);
   const [ultima, setUltima] = useState<{ consequencia: string; sinal: string; acerto: boolean } | null>(null);
-  const [recordes, setRecordes] = useState<Recorde[]>(() => carregarRecordes());
+  const [recordes, setRecordes] = useState<Recorde[]>([]);
+  const [carregandoRecordes, setCarregandoRecordes] = useState(false);
+  const recordesCarregados = useRef(false);
   const tituloRef = useRef<HTMLHeadingElement>(null);
   const fimRef = useRef<HTMLHeadingElement>(null);
 
@@ -31,6 +33,21 @@ export default function App() {
   useEffect(() => {
     if (tela === 'fim') fimRef.current?.focus();
   }, [tela]);
+
+  // Estado de carregamento real: ao abrir Recordes pela primeira vez, a
+  // leitura do armazenamento local é assíncrona; até resolver, a aba
+  // mostra skeleton (sem salto de layout) em vez de piscar o vazio.
+  function abrirAba(novaAba: Aba) {
+    setAba(novaAba);
+    if (novaAba === 'recordes' && !recordesCarregados.current) {
+      setCarregandoRecordes(true);
+      void Promise.resolve().then(() => {
+        recordesCarregados.current = true;
+        setRecordes(carregarRecordes());
+        setCarregandoRecordes(false);
+      });
+    }
+  }
 
   function comecar(cenarioId: string) {
     setJogo(criarJogo(cenarioId));
@@ -83,7 +100,7 @@ export default function App() {
           <button
             key={a.id} type="button" role="tab" aria-selected={aba === a.id}
             className={aba === a.id ? 'botao-primario' : 'botao-secundario'}
-            onClick={() => setAba(a.id)}
+            onClick={() => abrirAba(a.id)}
           >
             {a.rotulo}
           </button>
@@ -256,7 +273,15 @@ export default function App() {
       {aba === 'recordes' && (
         <main className="cartao mx-auto max-w-3xl p-6">
           <h2 className="text-2xl font-bold">Recordes neste aparelho</h2>
-          {recordes.length === 0 ? (
+          {carregandoRecordes ? (
+            <div role="status" aria-live="polite" aria-busy="true" className="mt-3">
+              <p className="text-sm font-semibold">Carregando recordes deste aparelho…</p>
+              <div aria-hidden="true" className="mt-3 grid gap-2">
+                <div className="balao-consequencia p-3 text-sm" style={{ opacity: 0.55 }}>Carregando…</div>
+                <div className="balao-consequencia p-3 text-sm" style={{ opacity: 0.35 }}>Carregando…</div>
+              </div>
+            </div>
+          ) : recordes.length === 0 ? (
             <p className="mt-3 text-sm" style={{ color: 'var(--creme-suave)' }}>
               Nenhum treino concluído ainda. Termine uma conversa simulada e seu placar aparece aqui —
               guardado só neste aparelho, sem conta e sem envio.

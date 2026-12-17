@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it } from 'vitest';
 import App from '../src/App';
@@ -59,5 +59,16 @@ describe('interface', () => {
     expect(screen.getByText(/conta foi entregue/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Escolher outro treino' }));
     expect(screen.getByText(/Escolha o treino/)).toBeInTheDocument();
+  });
+});
+
+describe('estado de carregamento', () => {
+  it('carregando recordes aparece antes do estado vazio e depois resolve', async () => {
+    render(<App />);
+    // Clique síncrono: a leitura assíncrona ainda não resolveu.
+    fireEvent.click(screen.getByRole('tab', { name: 'Recordes' }));
+    expect(screen.getByRole('status')).toHaveTextContent(/Carregando recordes/);
+    expect(await screen.findByText(/Nenhum treino concluído ainda/)).toBeInTheDocument();
+    expect(screen.queryByText(/Carregando recordes/)).not.toBeInTheDocument();
   });
 });
