@@ -2,8 +2,9 @@
 
 Nascimento em 17/12/2026 (lote GitHub 17/12, Jogos, row 3806).
 Vereditos PASSA/N/A por superfície; reprovação corrige na mesma
-passada e re-verifica. SHA do HEAD conferido ao final da publicação
-(registrado no log do lote); push novo invalida o veredito afetado.
+passada e re-verifica. HEAD de nascimento `ce11e08b0faf537c62ceb0ba504b167736b14569`;
+correção do gate visual determinístico no commit seguinte, com
+re-verificação completa no novo HEAD (log do lote).
 
 | Auditor | Veredito | Evidência |
 |---|---|---|

@@ -75,7 +75,12 @@ const url = `http://127.0.0.1:${servidor.address().port}/nao-compartilha-tela/`;
 const axeFonte = readFileSync(join(raiz, 'node_modules', 'axe-core', 'axe.min.js'), 'utf8');
 mkdirSync(baselines, { recursive: true });
 let falhas = 0;
-const browser = await chromium.launch({ executablePath, args: ['--no-sandbox'] });
+// Renderização determinística entre Chromium local e Chrome do CI:
+// sem hinting/LCD text, a diferença de fonte entre ambientes some.
+const browser = await chromium.launch({
+  executablePath,
+  args: ['--no-sandbox', '--font-render-hinting=none', '--disable-lcd-text', '--force-device-scale-factor=1'],
+});
 try {
   for (const vp of VIEWPORTS) {
     const page = await browser.newPage({ viewport: { width: vp.width, height: vp.height } });
