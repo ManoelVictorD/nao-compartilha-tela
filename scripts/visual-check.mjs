@@ -46,7 +46,7 @@ function servir() {
     const distRaiz = resolve(dist);
     const relLimpo = rel === '/' ? '/index.html' : (rel.startsWith('/') ? rel : `/${rel}`);
     const arquivo = resolve(distRaiz, `.${relLimpo}`);
-    if (arquivo !== distRaiz && !arquivo.startsWith(distRaiz + sep)) {
+    if (!arquivo.startsWith(distRaiz + sep)) {
       res.writeHead(404); res.end('não encontrado'); return;
     }
     let fd;
