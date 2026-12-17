@@ -95,3 +95,33 @@ describe('auditoria quíntupla 17/12 — UI dentro da cobertura', () => {
     expect(screen.getByText(/Nenhum treino concluído ainda/)).toBeInTheDocument();
   });
 });
+
+describe('fechamento quintupla 17/12 — abas e clique duplo', () => {
+  it('padrao de abas completo: aria-controls/tabpanel e setas/Home/End', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    const jogar = screen.getByRole('tab', { name: 'Jogar' });
+    expect(jogar).toHaveAttribute('aria-controls', 'painel-jogar');
+    expect(screen.getByRole('tabpanel')).toHaveAttribute('aria-labelledby', 'aba-jogar');
+    jogar.focus();
+    await user.keyboard('{ArrowRight}');
+    expect(screen.getByRole('tab', { name: 'Se já caiu' })).toHaveFocus();
+    expect(screen.getByRole('tab', { name: 'Se já caiu' })).toHaveAttribute('aria-selected', 'true');
+    await user.keyboard('{End}');
+    expect(screen.getByRole('tab', { name: 'Regras e fontes' })).toHaveFocus();
+    await user.keyboard('{Home}');
+    expect(screen.getByRole('tab', { name: 'Jogar' })).toHaveFocus();
+    await user.keyboard('{ArrowLeft}');
+    expect(screen.getByRole('tab', { name: 'Regras e fontes' })).toHaveFocus();
+  });
+
+  it('clique duplo na mesma decisao nao avanca dois passos', async () => {
+    const { act } = await import('@testing-library/react');
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: /Nível 1/ }));
+    const botao = screen.getByRole('button', { name: 'Parar e conferir no canal oficial' });
+    act(() => { botao.click(); botao.click(); });
+    expect(screen.getByText(/mensagem 2 de 6/)).toBeInTheDocument();
+  });
+});

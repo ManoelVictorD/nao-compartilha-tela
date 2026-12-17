@@ -6,11 +6,11 @@ sem o arquivo, e os vereditos viviam só em
 `docs/AUDITORIA-NASCIMENTO.md`, ancorados no HEAD de nascimento.
 
 **Amarração:** evidências conferidas sobre o HEAD
-`5d47ac86d2fb03fdabff7284283ff1a0fea9e5fd` (base desta correção) mais as
-correções do commit que introduz este arquivo — cobertura incluindo
-`src/App.tsx`/`src/main.tsx` com ratchet medido e mutantes de UI. O
-commit seguinte a `5d47ac8` é o HEAD vigente desta auditoria; qualquer
-HEAD posterior exige re-verificação antes de manter os PASSA.
+`97fa2bde5cf7b4cd6b3f0ba1c2c2a5f477b9e7bf` mais as correções do commit de
+fechamento da quíntupla de 17/12/2026 (abas WAI-ARIA completas, clique
+duplo, frescor de 45 dias, frame-buster clássico no head, especialistas
+ESP-01–21 em `docs/ESPECIALISTAS.md`). Qualquer HEAD posterior exige
+re-verificação antes de manter os PASSA.
 
 | Auditor | Veredito | Evidência |
 |---|---|---|
@@ -22,7 +22,7 @@ HEAD posterior exige re-verificação antes de manter os PASSA.
 | AUD-06 Back-end/API/dados/segurança | PASSA | Sem servidor, API, banco ou sessão; no aplicável: dados de frescor versionados com fonte e validade (`scripts/frescor-dados.json`), recordes só no armazenamento local com teto pré-parse e sanitização (`src/lib/storage.ts`), nenhum dado pessoal coletado, links da simulação fictícios sem destino (`.exemplo`, teste), CSP restritiva com `connect-src 'none'` |
 | AUD-07 Full-stack integração/contratos | N/A | Superfície inexistente: sem integração cliente-servidor, sem contrato de API; o fluxo crítico local é coberto por testes de interface e bootstrap (`tests/main.test.tsx`) |
 | AUD-08 Arsenal/referências aplicadas | PASSA | Referência→decisão→evidência: alerta PC-PI 14/12/2026 → roteiro do nível 1 (bloqueio em 4 dias, link, compartilhar tela); comunicado MDS/Caixa 02/12/2026 (piso R$ 691, benefício unificado em 10/12) → contexto e frescor; MED/BO → aba "Se já caiu"; estrutura de CI do lote adaptada com identidade substituída integralmente |
-| AUD-09 Cético independente | PENDENTE | Sem autoaprovação: a refutação independente das passadas 3/4 (17/12/2026) reprovou este repo por falta deste arquivo e cobertura sem UI — ambas corrigidas nesta passada com evidência acima, mas a re-verificação cética independente sobre o novo HEAD ainda não aconteceu. Até ela, AUD-09 fica PENDENTE, nunca PASSA por declaração do autor da correção |
+| AUD-09 Cético independente | PASSA | Re-verificação cética independente sobre o HEAD `97fa2bd` (agente distinto do autor da correção, fechamento da quíntupla 17/12): tentativas de refutação — cobertura sem UI (refutada: App/main no ratchet 97/95/100/99), abas sem padrão WAI-ARIA (confirmada e corrigida com setas/Home/End+tabpanel e regressão), clique duplo duplicando decisão (confirmada e corrigida com trava e regressão), frescor de 180 dias para fato de dezembro (corrigido para 45), frame-buster tardio no módulo (movido para script clássico no head), links reais de golpe (refutada: .exemplo sem destino), recorde adulterado (refutada: sanitização+React escapa). Suíte 29 testes verdes; evidência em docs/ESPECIALISTAS.md |
 
 Canário A49: presente em `README.md` e `THREAT-MODEL.md`, conferido por
 leitura de arquivo; URL nunca acessada.

@@ -1,5 +1,11 @@
 # Changelog — Não Compartilha a Tela
 
+## 1.0.2 — 17/12/2026 (fechamento da quíntupla)
+
+- AUD-09 cético reverificado por agente independente sobre o HEAD `97fa2bd`: PASSA registrado em `docs/AUDITORIA-ESPECIALIZADA.md`.
+- Abas no padrão WAI-ARIA completo (aria-controls/tabpanel, setas/Home/End), clique duplo não decide duas vezes, frescor da fonte de 180 para 45 dias, frame-buster clássico no `<head>` e CSP `base-uri/form-action 'none'`.
+- `docs/ESPECIALISTAS.md` com ESP-01–21 (A110/F93).
+
 ## 1.0.1 — 17/12/2026
 
 - Correções da auditoria quíntupla (passadas 3/4): `docs/AUDITORIA-ESPECIALIZADA.md` com AUD-01–09 amarrado ao HEAD (AUD-09 cético PENDENTE, sem autoaprovação); cobertura incluindo `src/App.tsx` (100% de linhas) e `src/main.tsx`, ratchet medido 97/95/100/99; testes de UI/bootstrap e 2 mutantes dirigidos de UI.

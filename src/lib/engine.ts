@@ -65,7 +65,7 @@ export const FONTE_GOLPE = {
   beneficio:
     'Pagamento do Bolsa Família de dezembro antecipado e unificado em 10/12/2026 para todas as famílias, independentemente do final do NIS, com piso de R$ 691 (MDS/Caixa, 02/12/2026).',
   atualizadoEm: '2026-12-17',
-  validadeDias: 180,
+  validadeDias: 45,
 } as const;
 
 /** Monta as 4 escolhas padrão de um passo, com textos próprios do passo. */

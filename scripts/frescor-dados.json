@@ -1,6 +1,6 @@
 { "itens": [
   { "nome": "golpe Bolsa Família (PC-PI 14/12/2026) + benefício dez unificado 10/12 piso R$ 691 (MDS/Caixa 02/12/2026)",
-    "atualizado_em": "2026-12-17", "validadeDias": 180,
+    "atualizado_em": "2026-12-17", "validadeDias": 45,
     "fonte": "Polícia Civil do Piauí 14/12/2026; MDS/Caixa 02/12/2026",
     "contemEm": { "arquivo": "src/lib/engine.ts", "trecho": "R$ 691" } }
 ] }

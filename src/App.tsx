@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import {
   CENARIOS, FONTE_GOLPE, REGRA_DE_OURO, SE_JA_CAIU,
   buscarCenario, criarJogo, escolher, passoCorrente, placar,
@@ -23,6 +23,7 @@ export default function App() {
   const [recordes, setRecordes] = useState<Recorde[]>([]);
   const [carregandoRecordes, setCarregandoRecordes] = useState(false);
   const recordesCarregados = useRef(false);
+  const decisaoEmCurso = useRef(false);
   const tituloRef = useRef<HTMLHeadingElement>(null);
   const fimRef = useRef<HTMLHeadingElement>(null);
 
@@ -33,6 +34,10 @@ export default function App() {
   useEffect(() => {
     if (tela === 'fim') fimRef.current?.focus();
   }, [tela]);
+
+  useEffect(() => {
+    decisaoEmCurso.current = false;
+  }, [jogo]);
 
   // Estado de carregamento real: ao abrir Recordes pela primeira vez, a
   // leitura do armazenamento local é assíncrona; até resolver, a aba
@@ -50,6 +55,7 @@ export default function App() {
   }
 
   function comecar(cenarioId: string) {
+    decisaoEmCurso.current = false;
     setJogo(criarJogo(cenarioId));
     setUltima(null);
     setTela('jogando');
@@ -57,7 +63,10 @@ export default function App() {
   }
 
   function decidir(tipo: TipoEscolha) {
-    if (!jogo || !passo) return;
+    // Clique duplo antes do commit do React nao decide duas vezes nem
+    // duplica o recorde (auditoria quintupla 17/12, melhoria 6).
+    if (decisaoEmCurso.current || !jogo || !passo) return;
+    decisaoEmCurso.current = true;
     const opcao = passo.opcoes.find((o) => o.tipo === tipo);
     if (!opcao) return;
     const novo = escolher(jogo, tipo);
@@ -75,10 +84,27 @@ export default function App() {
   }
 
   function reiniciar() {
+    decisaoEmCurso.current = false;
     setJogo(null);
     setUltima(null);
     setTela('inicio');
     tituloRef.current?.focus();
+  }
+
+  // Padrao de abas WAI-ARIA completo: setas/Home/End movem foco e
+  // selecao (auditoria quintupla 17/12, melhoria 5).
+  function navegarAbas(evento: KeyboardEvent<HTMLButtonElement>, indice: number) {
+    const destinos: Record<string, number> = {
+      ArrowRight: (indice + 1) % ABAS.length,
+      ArrowLeft: (indice - 1 + ABAS.length) % ABAS.length,
+      Home: 0,
+      End: ABAS.length - 1,
+    };
+    const destino = destinos[evento.key];
+    if (destino === undefined) return;
+    evento.preventDefault();
+    abrirAba(ABAS[destino].id);
+    document.getElementById(`aba-${ABAS[destino].id}`)?.focus();
   }
 
   return (
@@ -96,11 +122,14 @@ export default function App() {
       </header>
 
       <nav aria-label="Seções do jogo" role="tablist" className="mb-6 flex flex-wrap justify-center gap-2">
-        {ABAS.map((a) => (
+        {ABAS.map((a, indice) => (
           <button
-            key={a.id} type="button" role="tab" aria-selected={aba === a.id}
+            key={a.id} type="button" role="tab" id={`aba-${a.id}`}
+            aria-selected={aba === a.id} aria-controls={`painel-${a.id}`}
+            tabIndex={aba === a.id ? 0 : -1}
             className={aba === a.id ? 'botao-primario' : 'botao-secundario'}
             onClick={() => abrirAba(a.id)}
+            onKeyDown={(evento) => navegarAbas(evento, indice)}
           >
             {a.rotulo}
           </button>
@@ -108,7 +137,7 @@ export default function App() {
       </nav>
 
       {aba === 'jogar' && (
-        <main className="grid items-start gap-6 lg:grid-cols-[minmax(0,26rem)_1fr]">
+        <main role="tabpanel" id="painel-jogar" aria-labelledby="aba-jogar" className="grid items-start gap-6 lg:grid-cols-[minmax(0,26rem)_1fr]">
           {/* Aparelho desenhado: a conversa vive dentro dele. */}
           <section aria-label="Celular da simulação" className="aparelho mx-auto w-full max-w-[26rem] p-3 pb-5">
             <div className="aparelho-notch" aria-hidden="true" />
@@ -257,7 +286,7 @@ export default function App() {
       )}
 
       {aba === 'se-caiu' && (
-        <main className="cartao mx-auto max-w-3xl p-6">
+        <main role="tabpanel" id="painel-se-caiu" aria-labelledby="aba-se-caiu" className="cartao mx-auto max-w-3xl p-6">
           <h2 className="text-2xl font-bold">Se você já caiu no golpe</h2>
           <p className="mt-2 text-sm" style={{ color: 'var(--creme-suave)' }}>
             Sem culpa e sem vergonha: o golpe é feito para assustar. O que protege agora é agir
@@ -271,7 +300,7 @@ export default function App() {
       )}
 
       {aba === 'recordes' && (
-        <main className="cartao mx-auto max-w-3xl p-6">
+        <main role="tabpanel" id="painel-recordes" aria-labelledby="aba-recordes" className="cartao mx-auto max-w-3xl p-6">
           <h2 className="text-2xl font-bold">Recordes neste aparelho</h2>
           {carregandoRecordes ? (
             <div role="status" aria-live="polite" aria-busy="true" className="mt-3">
@@ -308,7 +337,7 @@ export default function App() {
       )}
 
       {aba === 'fontes' && (
-        <main className="cartao mx-auto max-w-3xl p-6">
+        <main role="tabpanel" id="painel-fontes" aria-labelledby="aba-fontes" className="cartao mx-auto max-w-3xl p-6">
           <h2 className="text-2xl font-bold">Regras e fontes</h2>
           <div className="mt-3 grid gap-3 text-sm">
             <p><strong>O golpe real.</strong> {FONTE_GOLPE.descricao}</p>
