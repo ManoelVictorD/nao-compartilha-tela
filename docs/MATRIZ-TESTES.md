@@ -14,7 +14,7 @@ sem dado em servidor. Menção em documento não conta como ferramenta.
 | 5 | Sistema | ✅ | Build Vite servido e navegado (console-check + visual-check) |
 | 6 | E2E/UI | ✅ | `scripts/console-check.mjs`: nível 1 completo, fim, 4 abas |
 | 7 | Acessibilidade (axe) | ✅ | `scripts/visual-check.mjs`: axe 0 critical/serious nos 3 viewports (`region/moderate` registrado) |
-| 8 | Regressão visual | ✅ | Baselines versionadas 1440×900/768×1024/390×844 + pixelmatch (tolerância 0,5%) |
+| 8 | Regressão visual | ✅ | Baselines versionadas 1440×900/768×1024/390×844 + pixelmatch (tolerância 1% (antialiasing entre navegadores)) |
 | 9 | Performance/budget | ✅ | `scripts/perf-budget.mjs`: medido 370.893 bytes, budget 427.000 (+15%, ratchet) |
 | 10 | Carga | N/A | Sem servidor; hospedagem estática do Pages |
 | 11 | Estresse | N/A | Sem servidor nem fila; cálculo local trivial |

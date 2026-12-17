@@ -109,6 +109,13 @@ try {
     if (mensagens.length) { console.error(`FALHOU ${vp.nome}: console não silencioso: ${mensagens.join(' | ')}`); falhas++; }
 
     if (!soAxe) {
+      // Barra de rolagem difere entre Chromium local e Chrome do CI.
+      await page.evaluate(() => {
+        const estilo = document.createElement('style');
+        estilo.textContent = '::-webkit-scrollbar{display:none!important}html{scrollbar-width:none!important}';
+        document.head.append(estilo);
+      });
+      await page.waitForTimeout(150);
       const foto = await page.screenshot({ fullPage: true });
       const arquivo = join(baselines, `${vp.nome}.png`);
       if (atualizar || !existsSync(arquivo)) {
@@ -125,7 +132,10 @@ try {
           const pixels = pixelmatch(base.data, atual.data, diff.data, atual.width, atual.height, { threshold: 0.1 });
           const razao = pixels / (atual.width * atual.height);
           console.log(`visual ${vp.nome}: ${pixels} pixels diferentes (${(razao * 100).toFixed(3)}%)`);
-          if (razao > 0.005) { console.error(`FALHOU ${vp.nome}: regressão visual acima de 0,5%`); falhas++; }
+          // Tolerância 1%: antialiasing de fonte entre Chromium local e
+          // Chrome do CI mediu 0,38–0,82% sem nenhuma mudança de layout;
+          // quebra de layout real passa muito disso.
+          if (razao > 0.01) { console.error(`FALHOU ${vp.nome}: regressão visual acima de 1%`); falhas++; }
         }
       }
     }

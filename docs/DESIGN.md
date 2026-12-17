@@ -53,7 +53,7 @@ não há rede (superfície inexistente, não omissão).
 ## Gate visual (A96–A97)
 
 `npm run visual-check`: regressão visual (pixelmatch, tolerância
-0,5%) + axe (0 critical/serious; `region/moderate` registrado) +
+1% (antialiasing entre navegadores)) + axe (0 critical/serious; `region/moderate` registrado) +
 overflow zero + console zero, nos 3 viewports, no estado "jogando".
 Screenshots do nascimento olhados um a um; evidência e vereditos em
 `docs/AUDITORIA-NASCIMENTO.md`.
