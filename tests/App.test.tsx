@@ -72,3 +72,26 @@ describe('estado de carregamento', () => {
     expect(screen.queryByText(/Carregando recordes/)).not.toBeInTheDocument();
   });
 });
+
+describe('auditoria quíntupla 17/12 — UI dentro da cobertura', () => {
+  it('jogar de novo, passo a passo completo e apagar recordes', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: /Ver o passo a passo completo/ }));
+    expect(screen.getByText(/MED \(Mecanismo Especial de Devolução\)/)).toBeInTheDocument();
+    await user.click(screen.getByRole('tab', { name: 'Jogar' }));
+    await user.click(screen.getByRole('button', { name: /Nível 1/ }));
+    await user.click(screen.getByRole('button', { name: 'Parar e conferir no canal oficial' }));
+    expect(screen.getByText(/Boa decisão\./)).toBeInTheDocument();
+    for (let i = 0; i < 5; i++) {
+      await user.click(screen.getByRole('button', { name: 'Parar e conferir no canal oficial' }));
+    }
+    expect(screen.getByText(/Fim do treino/)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Jogar de novo' }));
+    expect(screen.getByText(/BLOQUEADA em 4 dias/)).toBeInTheDocument();
+    await user.click(screen.getByRole('tab', { name: 'Recordes' }));
+    expect(await screen.findByText(/60 pontos/)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Apagar recordes' }));
+    expect(screen.getByText(/Nenhum treino concluído ainda/)).toBeInTheDocument();
+  });
+});

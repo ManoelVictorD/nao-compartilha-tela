@@ -47,11 +47,11 @@ sem dado em servidor. Menção em documento não conta como ferramenta.
 | 38 | Firmware/HIL | N/A | Sem hardware |
 | 39 | Supply-chain | ✅ | Actions por SHA + `actions.lock`, zizmor, Scorecard, SBOM |
 | 40 | Conteúdo/honestidade | ✅ | Testes travam fonte/data/piso e links fictícios rotulados |
-| 41 | Cobertura com threshold | ✅ | v8: linhas 100, funções 100, branches 95, statements 100 (medido no nascimento; ratchet) |
+| 41 | Cobertura com threshold | ✅ | v8 incluindo `src/App.tsx`+`src/main.tsx`: linhas 99, funções 100, branches 95, statements 97 (medido 99,09/100/95,41/97,69 na auditoria quíntupla 17/12; ratchet) |
 | 42 | Frescor de dados | ✅ | `scripts/check-frescor.mjs` + `frescor-dados.yml` semanal (validade 180d) |
 | 43 | innerHTML seguro | ✅ | Zero `innerHTML` em `src/` (JSX escapa); payload em recorde é texto |
 | 44 | UI sem monolito | ✅ | `src/App.tsx` 319 linhas (≤500) |
 | 45 | Design/QA visual A92–A97 | ✅ | Tokens + `docs/DESIGN.md` + gate visual/axe/console + screenshots olhados |
 
 Meta de subida registrada: branches de cobertura 95 → 98 quando o
-motor crescer; mutantes dirigidos 5 → ampliar por módulo novo.
+motor crescer; mutantes dirigidos 7 (5 motor/storage + 2 UI) → ampliar por módulo novo.

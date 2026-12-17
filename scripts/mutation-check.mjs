@@ -13,13 +13,15 @@ const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CONFIG = {
   "thresholds": { "high": 100, "low": 100, "break": 100 },
   "pacote": ".",
-  "testCmd": ["./node_modules/.bin/vitest", "run", "tests/engine.test.ts", "tests/storage.test.ts"],
+  "testCmd": ["./node_modules/.bin/vitest", "run", "tests/engine.test.ts", "tests/storage.test.ts", "tests/App.test.tsx"],
   "mutants": [
     ["src/lib/engine.ts", "const integridade = Math.max(0, 100 - danoTotal);", "const integridade = Math.max(0, 90 - danoTotal);", "integridade inicial rebaixada"],
     ["src/lib/engine.ts", "integridade >= 100", "integridade > 100", "conta intacta inalcançável"],
     ["src/lib/engine.ts", "encerrado: proximo >= buscarCenario(estado.cenarioId).passos.length,", "encerrado: proximo > buscarCenario(estado.cenarioId).passos.length,", "jogo nunca encerra no último passo"],
     ["src/lib/engine.ts", "pontosMaximos: cenario.passos.length * 10,", "pontosMaximos: cenario.passos.length * 9,", "pontuação máxima errada"],
-    ["src/lib/storage.ts", ".slice(0, MAXIMO);", ".slice(0, MAXIMO + 5);", "recordes sem limite"]
+    ["src/lib/storage.ts", ".slice(0, MAXIMO);", ".slice(0, MAXIMO + 5);", "recordes sem limite"],
+    ["src/App.tsx", "acerto: tipo === 'parar'", "acerto: tipo !== 'parar'", "UI inverte acerto e sinal do golpe"],
+    ["src/App.tsx", "pontos: p.pontos,", "pontos: p.pontos + 1,", "recorde gravado com ponto a mais"]
   ]
 };
 let vivos = 0;

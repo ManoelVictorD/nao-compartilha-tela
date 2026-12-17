@@ -1,5 +1,9 @@
 # Changelog — Não Compartilha a Tela
 
+## 1.0.1 — 17/12/2026
+
+- Correções da auditoria quíntupla (passadas 3/4): `docs/AUDITORIA-ESPECIALIZADA.md` com AUD-01–09 amarrado ao HEAD (AUD-09 cético PENDENTE, sem autoaprovação); cobertura incluindo `src/App.tsx` (100% de linhas) e `src/main.tsx`, ratchet medido 97/95/100/99; testes de UI/bootstrap e 2 mutantes dirigidos de UI.
+
 ## 1.0.0 — 17/12/2026
 
 - Nascimento do projeto (lote GitHub 17/12/2026, Jogos): treino
