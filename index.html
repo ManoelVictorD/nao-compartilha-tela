@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Não Compartilha a Tela — jogo em pt-BR que treina a conversa do golpe que ameaça bloquear a conta em 4 dias e pede compartilhar a tela dentro do app do banco (alerta PC-PI 14/12/2026). Simulação rotulada, placar, sinais em linguagem simples e o que fazer se já caiu (MED, BO). Grátis e local."
+    />
+    <meta name="theme-color" content="#1c0724" />
+    <!--
+      CSP via <meta>: o GitHub Pages não permite cabeçalhos customizados.
+      O jogo é 100% local: não carrega script, fonte ou imagem de terceiros.
+      NUNCA colocar a diretiva de framing aqui (baseline A39): ela só vale
+      por header HTTP e o navegador emite uma mensagem no console quando
+      vem por <meta> — o console tem que ficar totalmente silencioso. A
+      proteção contra framing é o frame-buster em src/main.tsx.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Não Compartilha a Tela — treine o golpe do bloqueio de conta</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 2rem; text-align: center">
+        O Não Compartilha a Tela precisa de JavaScript para funcionar — todos os seus dados ficam no seu
+        aparelho.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

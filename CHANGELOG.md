@@ -1,0 +1,21 @@
+# Changelog — Não Compartilha a Tela
+
+## 1.0.0 — 17/12/2026
+
+- Nascimento do projeto (lote GitHub 17/12/2026, Jogos): treino
+  jogável da conversa do golpe do Bolsa Família alertado pela Polícia
+  Civil do Piauí em 14/12/2026 (bloqueio em 4 dias, link malicioso,
+  compartilhamento de tela dentro do aplicativo bancário; benefício de
+  dezembro unificado em 10/12, piso de R$ 691 — MDS/Caixa 02/12/2026).
+- Três cenários simulados e rotulados (6 mensagens cada), quatro
+  escolhas por mensagem, sinal em linguagem simples, placar lateral
+  com integridade da conta, passo a passo "se já caiu" (MED, BO) e
+  recordes locais.
+- Identidade própria: tela de celular noturna roxo-ameixa, balões
+  verde-limão de alerta, aparelho desenhado com placar lateral
+  (tokens em `src/index.css`, decisões em `docs/DESIGN.md`).
+- Piso de nascimento completo: cobertura com threshold medido
+  (100/100/95/100), mutação dirigida agendada com break 100%, axe,
+  regressão visual 3 viewports com baselines olhadas, orçamento de
+  performance, frescor de fontes, console silencioso, CI bloqueante
+  com actions por SHA + actions.lock, canário A49 plantado.

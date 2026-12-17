@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* Tokens — identidade "tela de celular noturna roxo-ameixa" (docs/DESIGN.md).
+   Nunca a paleta Armadaine. Contraste AA conferido nos pares usados. */
+:root {
+  --ameixa-fundo: #1c0724;
+  --ameixa-profundo: #2a0e33;
+  --ameixa-cartao: #371445;
+  --ameixa-borda: #5b2a6e;
+  --lima: #c8f542;
+  --lima-texto: #22330a;
+  --creme: #fdf6ec;
+  --creme-suave: #e8d8f2;
+  --alerta: #ffb3c7;
+  --perigo: #ff8fa3;
+  --fonte-titulo: "Fraunces Variable", Georgia, serif;
+  --fonte-corpo: "Space Grotesk Variable", system-ui, sans-serif;
+  --raio-aparelho: 2.6rem;
+  --raio-balao: 1.1rem;
+  --espaco: 1rem;
+}
+
+body {
+  background:
+    radial-gradient(60rem 40rem at 15% -10%, #4a1a5e 0%, transparent 60%),
+    radial-gradient(50rem 36rem at 110% 110%, #3d1150 0%, transparent 55%),
+    var(--ameixa-fundo);
+  color: var(--creme);
+  font-family: var(--fonte-corpo);
+}
+
+h1, h2, h3 { font-family: var(--fonte-titulo); letter-spacing: -0.01em; }
+
+.aparelho {
+  background: linear-gradient(180deg, #24102e, #1a0a21);
+  border: 3px solid #12061a;
+  border-radius: var(--raio-aparelho);
+  box-shadow: 0 0 0 2px var(--ameixa-borda), 0 30px 60px rgb(0 0 0 / 0.55), inset 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+.aparelho-notch {
+  width: 7rem; height: 1.4rem; margin: 0 auto;
+  background: #12061a; border-radius: 0 0 1rem 1rem;
+}
+.balao-golpista {
+  background: var(--ameixa-cartao);
+  border: 1px solid var(--ameixa-borda);
+  border-radius: var(--raio-balao);
+  border-bottom-left-radius: 0.25rem;
+}
+.balao-sinal {
+  background: var(--lima); color: var(--lima-texto);
+  border-radius: var(--raio-balao); border-bottom-right-radius: 0.25rem;
+}
+.balao-consequencia {
+  background: #12061a; border: 1px dashed var(--ameixa-borda);
+  border-radius: var(--raio-balao);
+}
+.cartao {
+  background: color-mix(in srgb, var(--ameixa-profundo) 88%, transparent);
+  border: 1px solid var(--ameixa-borda);
+  border-radius: 1.25rem;
+}
+.botao-escolha {
+  min-height: 3.25rem; text-align: left; width: 100%;
+  border: 1.5px solid var(--ameixa-borda); border-radius: 0.9rem;
+  padding: 0.7rem 0.9rem; background: #24102e; color: var(--creme);
+  transition: border-color 120ms ease, background 120ms ease, transform 120ms ease;
+}
+.botao-escolha:hover { border-color: var(--lima); background: #2f1540; }
+.botao-escolha:active { transform: scale(0.99); }
+.botao-escolha[data-tipo="parar"] { border-color: var(--lima); }
+.botao-primario {
+  min-height: 3.25rem; border-radius: 999px; padding: 0.7rem 1.4rem;
+  background: var(--lima); color: var(--lima-texto); font-weight: 700;
+}
+.botao-primario:hover { filter: brightness(1.06); }
+.botao-secundario {
+  min-height: 3rem; border-radius: 999px; padding: 0.6rem 1.2rem;
+  border: 1.5px solid var(--ameixa-borda); color: var(--creme); background: transparent;
+}
+.botao-secundario:hover { border-color: var(--lima); }
+:focus-visible { outline: 3px solid var(--lima); outline-offset: 2px; }
+.barra-integridade { height: 0.8rem; border-radius: 999px; background: #12061a; overflow: hidden; }
+.barra-integridade > div { height: 100%; background: var(--lima); transition: width 300ms ease; }
+.barra-integridade[data-baixa="true"] > div { background: var(--perigo); }
+.selo-simulacao {
+  display: inline-block; border: 1.5px dashed var(--lima); color: var(--lima);
+  border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.8rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
