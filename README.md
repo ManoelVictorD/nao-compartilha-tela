@@ -38,6 +38,10 @@ conversa, dentro de um celular desenhado na tela:
 do banco, é golpe. Desligue, bloqueie o número e confira no canal
 oficial aberto por você.
 
+## Captura de tela
+
+![Captura de tela da interface do projeto](tests/visual/baselines/desktop-1440x900.png)
+
 ## Fontes e frescor
 
 - Alerta do golpe: Polícia Civil do Piauí, 14/12/2026 (ameaça de
