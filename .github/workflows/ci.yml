@@ -324,3 +324,12 @@ jobs:
         env:
           CHROMIUM_EXECUTABLE: /usr/bin/google-chrome
         run: npm run visual-check
+
+      - name: Publicar capturas atuais do gate visual
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: visual-actual
+          path: visual-actual
+          retention-days: 7
+          if-no-files-found: warn

@@ -129,6 +129,12 @@ try {
       });
       await page.waitForTimeout(150);
       const foto = await page.screenshot({ fullPage: true });
+      // Captura atual sempre gravada para revisão: no CI ela sobe como
+      // artefato quando o gate reprova, e a baseline só muda depois de
+      // revisar a captura do próprio runner, com o teto intacto.
+      const pastaAtual = join(raiz, 'visual-actual');
+      mkdirSync(pastaAtual, { recursive: true });
+      writeFileSync(join(pastaAtual, `${vp.nome}.png`), foto);
       const arquivo = join(baselines, `${vp.nome}.png`);
       if (atualizar || !existsSync(arquivo)) {
         writeFileSync(arquivo, foto);
