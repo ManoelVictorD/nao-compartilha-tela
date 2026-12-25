@@ -96,7 +96,7 @@ export const CENARIOS: Cenario[] = [
         id: 'ameaca', remetente: REMETENTE,
         mensagem: 'URGENTE: sua conta do benefício será BLOQUEADA em 4 dias por pendência fiscal. Regularize agora para não perder o pagamento de dezembro.',
         opcoes: escolhas({
-          responder: ['Você responde "o que eu faço?" e a conversa continua — o golpista ganhou sua atenção.', 'Pressa e ameaça são o primeiro sinal: quem quer te assustar não quer que você pense.'],
+          responder: ['Você responde "o que eu faço?" e a conversa continua, o golpista ganhou sua atenção.', 'Pressa e ameaça são o primeiro sinal: quem quer te assustar não quer que você pense.'],
           clicar: ['Ainda não há link, mas você procurou onde clicar: a pressa já funcionou.', 'Ameaça com prazo curto serve para você agir sem conferir.'],
           compartilhar: ['Você oferece a tela antes mesmo do pedido: é tudo o que o golpista quer.', 'Nenhum órgão oficial pede para ver a tela do seu celular. Nunca.'],
           parar: ['Você respira e confere no aplicativo oficial do benefício, aberto por você. Não há pendência nenhuma.', 'Parar e conferir no canal oficial desarma a ameaça: pendência de verdade aparece no canal oficial.'],
@@ -107,7 +107,7 @@ export const CENARIOS: Cenario[] = [
         mensagem: 'Para desbloquear, acesse o link e confirme seus dados:',
         detalhe: 'desbloqueio-beneficio.exemplo (link fictício da simulação)',
         opcoes: escolhas({
-          responder: ['Você pergunta se é seguro. Ele responde "sim, confia" — a palavra dele não vale nada.', 'Perguntar ao golpista se o golpe é golpe não protege ninguém.'],
+          responder: ['Você pergunta se é seguro. Ele responde "sim, confia", a palavra dele não vale nada.', 'Perguntar ao golpista se o golpe é golpe não protege ninguém.'],
           clicar: ['O link abre uma página igualzinha à oficial pedindo CPF e senha. É falsa.', 'Link que chega por mensagem pode imitar qualquer página. Endereço oficial você digita ou abre pelo aplicativo.'],
           compartilhar: ['Você compartilha a tela para "ele te ajudar no link": ele passa a ver tudo que você digita.', 'Com a tela compartilhada, ele vê senha, código e saldo em tempo real.'],
           parar: ['Você não clica. Abre o aplicativo oficial por conta própria: nenhuma pendência, nenhum bloqueio.', 'Link de mensagem nunca é o caminho. Canal oficial é o aplicativo que você já tem ou o endereço que você conhece.'],
@@ -120,7 +120,7 @@ export const CENARIOS: Cenario[] = [
           responder: ['Você manda os dados. Com CPF e código, ele tenta entrar na sua conta.', 'Código por SMS é chave da sua conta: quem pede o código quer entrar no seu lugar.'],
           clicar: ['Você volta ao link e digita CPF e código na página falsa.', 'Página de link de mensagem colhe seus dados para o golpista usar na hora.'],
           compartilhar: ['Você compartilha a tela e o código aparece na notificação, na frente dele.', 'Notificação com código na tela compartilhada entrega a chave sem você digitar nada.'],
-          parar: ['Você encerra a conversa. Nenhum canal oficial pede código por mensagem.', 'Código de verificação nunca se passa para ninguém — nem para quem diz ser do banco ou do governo.'],
+          parar: ['Você encerra a conversa. Nenhum canal oficial pede código por mensagem.', 'Código de verificação nunca se passa para ninguém, nem para quem diz ser do banco ou do governo.'],
         }),
       },
       {
@@ -129,7 +129,7 @@ export const CENARIOS: Cenario[] = [
         opcoes: escolhas({
           responder: ['Você diz que não sabe compartilhar. Ele te ensina, passo a passo, com paciência.', 'Ele tem paciência de sobra: guiar você dentro do banco é o objetivo inteiro do golpe.'],
           clicar: ['Ele manda outro link "para iniciar o compartilhamento". É mais uma página falsa.', 'Cada link novo é outra armadilha: pare na primeira.'],
-          compartilhar: ['Ele vê seu saldo, sua senha sendo digitada e guia você até a tela de transferência.', 'Este é o golpe inteiro: com a tela, ele não precisa invadir nada — você mostra tudo.'],
+          compartilhar: ['Ele vê seu saldo, sua senha sendo digitada e guia você até a tela de transferência.', 'Este é o golpe inteiro: com a tela, ele não precisa invadir nada, você mostra tudo.'],
           parar: ['Você desliga. Banco e governo nunca pedem compartilhamento de tela.', 'Regra de ouro: pediu para compartilhar a tela dentro do banco, é golpe. Desligue.'],
         }),
       },
@@ -373,7 +373,7 @@ export const SE_JA_CAIU: string[] = [
   'Se fez Pix, peça ao banco a abertura do MED (Mecanismo Especial de Devolução) na hora: quanto mais rápido, maior a chance de recuperar.',
   'Troque as senhas do banco e do e-mail a partir de outro aparelho ou depois de desinstalar qualquer aplicativo que o golpista mandou instalar.',
   'Guarde prints da conversa, número, horários e comprovantes: são a prova do golpe.',
-  'Faça boletim de ocorrência (BO) — em muitos estados dá para registrar pela internet, na delegacia eletrônica — e leve o protocolo ao banco.',
+  'Faça boletim de ocorrência (BO), em muitos estados dá para registrar pela internet, na delegacia eletrônica, e leve o protocolo ao banco.',
   'Avise o CRAS ou o canal oficial do benefício se usaram seus dados do Bolsa Família, e fique de olho em contas abertas em seu nome.',
 ];
 

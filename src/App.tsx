@@ -110,13 +110,13 @@ export default function App() {
   return (
     <div className="mx-auto min-h-screen w-full max-w-6xl px-4 py-6 sm:px-6">
       <header className="mb-6 text-center">
-        <p className="selo-simulacao">Simulação educativa — nenhum golpe de verdade</p>
+        <p className="selo-simulacao">Simulação educativa, nenhum golpe de verdade</p>
         <h1 ref={tituloRef} tabIndex={-1} className="mt-3 text-4xl font-bold sm:text-5xl">
           Não Compartilha a Tela
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-base" style={{ color: 'var(--creme-suave)' }}>
           Treine a conversa do golpe que ameaça bloquear sua conta e pede para você compartilhar
-          a tela dentro do aplicativo do banco. A cada mensagem, escolha o que fazer — e aprenda
+          a tela dentro do aplicativo do banco. A cada mensagem, escolha o que fazer, e aprenda
           o sinal em linguagem simples.
         </p>
       </header>
@@ -147,12 +147,12 @@ export default function App() {
                   <h2 className="text-2xl font-bold">Escolha o treino</h2>
                   <p className="mt-2 text-sm" style={{ color: 'var(--creme-suave)' }}>
                     Três conversas simuladas, seis mensagens cada. Em cada uma: responder, clicar,
-                    compartilhar a tela — ou parar e conferir no canal oficial.
+                    compartilhar a tela, ou parar e conferir no canal oficial.
                   </p>
                   <div className="mt-4 grid gap-3">
                     {CENARIOS.map((c) => (
                       <button key={c.id} type="button" className="botao-escolha" onClick={() => comecar(c.id)}>
-                        <span className="block font-bold">Nível {c.nivel} — {c.titulo}</span>
+                        <span className="block font-bold">Nível {c.nivel}, {c.titulo}</span>
                         <span className="mt-1 block text-sm" style={{ color: 'var(--creme-suave)' }}>{c.resumo}</span>
                       </button>
                     ))}
@@ -312,8 +312,7 @@ export default function App() {
             </div>
           ) : recordes.length === 0 ? (
             <p className="mt-3 text-sm" style={{ color: 'var(--creme-suave)' }}>
-              Nenhum treino concluído ainda. Termine uma conversa simulada e seu placar aparece aqui —
-              guardado só neste aparelho, sem conta e sem envio.
+              Nenhum treino concluído ainda. Termine uma conversa simulada e seu placar aparece aqui, guardado só neste aparelho, sem conta e sem envio.
             </p>
           ) : (
             <>
@@ -357,8 +356,7 @@ export default function App() {
               recordes só no armazenamento local do navegador.
             </p>
             <p style={{ color: 'var(--creme-suave)' }}>
-              Fontes conferidas e registradas em {FONTE_GOLPE.atualizadoEm.split('-').reverse().join('/')} —
-              alerta da Polícia Civil do Piauí de 14/12/2026 e comunicação MDS/Caixa de 02/12/2026
+              Fontes conferidas e registradas em {FONTE_GOLPE.atualizadoEm.split('-').reverse().join('/')}, alerta da Polícia Civil do Piauí de 14/12/2026 e comunicação MDS/Caixa de 02/12/2026
               sobre o pagamento unificado de dezembro.
             </p>
           </div>

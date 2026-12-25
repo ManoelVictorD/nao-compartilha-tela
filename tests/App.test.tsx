@@ -9,8 +9,8 @@ describe('interface', () => {
   it('início rotula a simulação e oferece os três níveis', () => {
     render(<App />);
     expect(screen.getByText(/Simulação educativa/)).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Nível 1 — O bloqueio em 4 dias/ })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /Nível 3 — O falso suporte do banco/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Nível 1,  O bloqueio em 4 dias/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Nível 3,  O falso suporte do banco/ })).toBeInTheDocument();
     expect(screen.getByText(/Pediu para compartilhar a tela/)).toBeInTheDocument();
   });
   it('jogar parando em tudo fecha com conta intacta e grava recorde', async () => {
