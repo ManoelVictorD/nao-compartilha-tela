@@ -49,3 +49,32 @@ Veredito ESP-01: PASSA nesta passada, amarrado ao HEAD base `2bc65b3718ede1e448a
 ## ESP-01 Produto: passada de 29/12/2026
 
 Veredito ESP-01: PASSA nesta passada, amarrado ao HEAD base `6cc0b7402928ab83b44720a62f772cc31f599527` relido no remoto antes da edição e ao commit filho direto desta passada, que contém este registro; o HEAD final publicado e o CI são conferidos no relatório do grupo A da passada de 29/12/2026 às 06:15. Aplicado em `docs/PRODUTO.md`, preservando tudo o que existia, as duas práticas que completam as nove do catálogo ESP-01 neste repo: teste de porta falsa com candidata específica do produto, ponto de entrada honesto, hipótese e limiar de decisão definidos antes da exposição, registro do resultado declarado como não executado até a janela rodar e retirada do artefato ao fim da janela; e sensibilidade de preço de Van Westendorp com conceito precificado e unidade de cobrança declarados antes da coleta, quatro perguntas abertas, respostas fora da ordem crescente contadas e tratadas por critério declarado, curvas acumuladas e faixa aceitável entre o ponto de barateza marginal e o ponto de encarecimento marginal, com ponto de indiferença e ponto ótimo só como referência de percepção e decisão final cruzada com custo, margem e teste real de compra. Nenhum número, usuário, métrica, amostra ou preço inventado como fato; hipótese e estimativa registradas como tais. Vereditos existentes das demais disciplinas preservados sem alteração.
+
+## Registro ESP-08 a ESP-14, 29/12/2026, base `f58a8af451f50cb2b9c2e93dd3ff4b23243e8842`
+
+Treino jogável da conversa de golpe em três cenários; o visual não foi
+alterado, só entraram teste e registro.
+
+1. ESP-08 desktop, N/A: docs/DESKTOP.md é molde de planejamento, não
+   aplicativo; não há Electron, janela própria, recurso experimental,
+   Blink ou ponte de preload neste repo.
+2. ESP-09 IoT, N/A: nenhum firmware ou dispositivo; o celular da
+   história é desenhado na página, sem interface de aparelho.
+3. ESP-10 cloud e SRE, N/A com decisão: jogo no navegador com 0
+   processos residentes, decisão e gatilho em docs/SLO.md; sem
+   Kubernetes, sem PodDisruptionBudget.
+4. ESP-11 ofensiva, N/A buscado: sem servidor HTTP, sem parâmetro de
+   consulta, corpo ou cookie e sem limite de uso único; o placar local
+   não é disputado por requisições paralelas.
+5. ESP-12 defensiva e AppSec, PASSA: integridade da versão publicada
+   pelo SBOM SPDX atestado da release por tag, conferível com
+   `gh attestation verify sbom.spdx.json --repo ManoelVictorD/nao-compartilha-tela`,
+   SSDF PS.2. Autorização por objeto com duas contas é N/A, pois não
+   há contas nem objeto guardado de outra pessoa.
+6. ESP-13 privacidade e LGPD, PASSA: prazo e eliminação dos recordes
+   locais e análise de impacto sem alto risco no PRIVACY.md, artigos
+   15, 16, 5 XVII e 38.
+7. ESP-14 QA, PASSA: tests/esp08-14-2026-12-29.test.ts joga o caso de
+   uso até o fim nos fluxos principal, alternativo e de exceção e
+   adivinha erro em cenário desconhecido e no ciclo gravar, reler e
+   limpar recorde.
