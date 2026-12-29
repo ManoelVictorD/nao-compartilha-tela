@@ -1,8 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './index.css';
-import '@fontsource-variable/fraunces';
-import '@fontsource-variable/space-grotesk';
+// Fontes: @font-face em index.css + preload no index.html (AUD-04
+// 2026-12-29, CLS de troca tardia sob rede lenta).
 import App from './App';
 
 // Frame-buster: script classico no <head> (public/frame-buster.js),

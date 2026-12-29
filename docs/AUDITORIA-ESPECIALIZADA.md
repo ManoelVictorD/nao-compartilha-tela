@@ -26,3 +26,21 @@ re-verificação antes de manter os PASSA.
 
 Canário A49: presente em `README.md` e `THREAT-MODEL.md`, conferido por
 leitura de arquivo; URL nunca acessada.
+
+## 2026-12-29 — AUD-04: CLS de troca tardia de fonte corrigido
+
+Medição ao vivo sob rede lenta (1,6 Mbps, 150 ms, CPU 4x, 320x700):
+CLS 0,1183, com deslocamento de 0,1157 atingindo MAIN, o parágrafo do
+cabeçalho e a NAV de abas. Causa confirmada localmente com o mesmo
+throttle: as fontes Fraunces/Space Grotesk (Fontsource, importadas no
+JS) só eram descobertas depois do JS+CSS e a troca `font-display: swap`
+tardia mudava a quebra de linha; com as fontes bloqueadas o CLS medido
+foi 0. Correção sem mudar o visual final (mesmos arquivos woff2):
+fontes auto-hospedadas em `public/fonts/` com nomes estáveis e licenças
+OFL ao lado, `@font-face` em `src/index.css`, preload das variantes
+latin no `index.html` e fallback com métricas casadas
+(size-adjust/ascent/descent medidos dos woff2 contra Arial/Georgia)
+para segurar a quebra se a troca ainda acontecer em rede mais lenta.
+Re-medição local no mesmo throttle e em 400 kbps: CLS 0 nos dois.
+design-lint OK (52 valores, nenhum novo), lint/typecheck limpos,
+33 testes verdes, perf-budget dentro do teto.
