@@ -18,3 +18,13 @@ rede depois de aberto. Sem instância para perder e sem Kubernetes,
 margem de pico, perda de zona e orçamento de interrupção de pods são
 superfícies inexistentes. Revisar se surgir placar em servidor, conta
 ou qualquer rota própria.
+
+## Quando chamar uma pessoa (ESP-20, 2026-12-30)
+
+O chamado cabe quando o treino passa a ensinar o contrario do seguro:
+cenario publicado premiando compartilhar a tela ou clicar no link,
+com gente jogando agora e correcao possivel na hora, como retirar o
+cenario e republicar. Urgencia, acao de quem recebe e dano visivel
+precisam coexistir. Recorde local que nao gravou num aparelho, sem
+conteudo errado no ar, fica como defeito anotado para a proxima
+rodada, sem interromper ninguem.

@@ -78,3 +78,19 @@ alterado, só entraram teste e registro.
    uso até o fim nos fluxos principal, alternativo e de exceção e
    adivinha erro em cenário desconhecido e no ciclo gravar, reler e
    limpar recorde.
+
+## ESP-15 a ESP-21 (2026-12-30)
+
+O celular do golpe e desenhado em DOM, nao em raster: a busca por
+img, picture, fundo raster e new Image voltou vazia e ESP-15 e N/A
+nomeado. ESP-16 foi aplicado nas quatro abas do treino, Jogar, Se ja
+caiu, Recordes e Regras e fontes, cada uma com titulo proprio na aba
+do navegador, sem nome de pessoa. O except do check-links ganhou a
+justificativa do arquivo ilegivel pulado e a varredura de captura
+vazia zerou (ESP-17). Novo .env.example nomeia o navegador das
+verificacoes e o sinal de CI, sem valor real, com .gitignore ja
+fechando variantes e preservando o exemplo (ESP-18). A revisao de
+dependencia ja bloqueava severidade alta so em pull_request, action
+por SHA completo (ESP-19 conferido). ESP-20 no SLO cuida do cenario
+que ensina a conduta errada. ESP-21 N/A: nenhum treino ou inferencia
+na busca, os cenarios sao regras escritas e auditaveis.

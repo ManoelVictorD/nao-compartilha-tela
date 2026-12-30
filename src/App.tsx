@@ -32,6 +32,10 @@ export default function App() {
   const cenario = jogo ? buscarCenario(jogo.cenarioId) : null;
 
   useEffect(() => {
+    document.title = `${ABAS.find((a) => a.id === aba)?.rotulo ?? 'Jogar'}: Não Compartilha a Tela`;
+  }, [aba]);
+
+  useEffect(() => {
     if (tela === 'fim') fimRef.current?.focus();
   }, [tela]);
 
