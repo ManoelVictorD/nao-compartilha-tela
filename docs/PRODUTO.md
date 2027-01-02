@@ -142,3 +142,116 @@ Quatro perguntas abertas, nesta ordem, sem valor sugerido na pergunta:
 - Leitura: curvas acumuladas das quatro respostas sobre a mesma escala de preço; faixa aceitável entre o ponto de barateza marginal e o ponto de encarecimento marginal; ponto de indiferença e ponto ótimo lidos só como referência de percepção, nunca como demanda provada.
 - Decisão final cruzada com custo de manter o conceito, margem necessária e teste real de compra antes de qualquer preço virar oferta; percepção de preço sozinha não autoriza cobrar.
 - Registro do resultado: conceito, unidade, perfil, tamanho da amostra, respostas inválidas, curvas, os quatro pontos e a decisão tomada anotados nesta seção quando a coleta rodar; sem coleta feita até 29/12/2026, nenhuma faixa é afirmada.
+
+## Escolha, prazo, pontuação, metas e jornada, 02/01/2027
+
+### Análise conjunta de escolha
+
+Decisão que esta análise sustenta: montar o pacote de treino contra o golpe da tela compartilhada para instituição que treina o próprio público, sem adivinhar o que ela valoriza entre cenário novo, relatório e acessibilidade. Em vez de perguntar atributo por atributo, a pessoa escolhe entre perfis completos combinados, e a troca aceita em cada escolha revela o peso de cada atributo.
+Quem escolhe: escola, centro de referência, associação de bairro e empresa que treinam beneficiário, aluno ou funcionário contra o golpe da conversa. Só entra na amostra quem vive a situação descrita, com triagem registrada junto das respostas.
+Atributos e níveis, tirados do produto real e das candidatas registradas neste documento:
+
+- cenários do treino: os três atuais mais cenários novos a cada alerta oficial; ou só os três atuais mantidos; ou cenário único genérico.
+- resultado para a instituição: relatório agregado do grupo sem dado pessoal de quem jogou; ou só placar individual na tela; ou nenhum resultado.
+- acessibilidade do treino: leitura fácil com áudio das mensagens e fonte grande; ou só texto em linguagem simples; ou texto técnico.
+- forma de uso: link que abre no celular e versão instalável que funciona sem internet; ou só link; ou só arquivo para computador.
+- preço do pacote por ano: menor, intermediário ou maior dentro da faixa que a coleta de sensibilidade de preço indicar, sem valor fechado antes dela.
+
+Proibição declarada antes de montar os perfis: nenhum perfil pede dado real de quem joga, imita nome, número, link ou marca oficial, ou manda mensagem de verdade, porque a simulação rotulada é o limite de segurança do treino. Combinação proibida não entra em perfil nenhum, nem para testar limite.
+Tarefa de escolha: em cada tarefa, dois ou três perfis completos lado a lado, mais a opção de não escolher nenhum. Estimativa de planejamento: 10 tarefas por pessoa, ordem dos perfis variando entre pessoas e perfil repetido de conferência no meio, sem aviso.
+Hipótese declarada antes da coleta: linguagem simples com o sinal do golpe explicado pesa mais que a quantidade de cenários, e o relatório agregado só vale se nenhum dado pessoal sair do aparelho. Hipótese é aposta registrada, não resultado.
+Amostra alvo: estimativa de planejamento de 20 pessoas válidas do perfil acima, antes de ler qualquer utilidade. Não é contagem de gente já ouvida.
+Leitura, só depois da coleta: utilidades parciais por nível e importância relativa de cada atributo, com a incerteza declarada ao lado. Simulação de perfil novo só dentro dos níveis testados, nunca extrapolando nível que ninguém escolheu. A decisão final cruza utilidade e importância com o custo de construir e manter cada nível e com teste real de uso ou de compra, porque escolha declarada em tarefa não é compra.
+Registro: análise não executada até 02/01/2027, sem coleta, sem respondente e sem utilidade calculada. Nenhum número de demanda, preferência ou preço é afirmado aqui. Quando a coleta rodar, amostra real, tarefas aplicadas, utilidades parciais, importância relativa, simulações dentro dos níveis testados e a decisão tomada entram nesta seção, e a hipótese acima é conferida contra o resultado.
+
+### Priorização MoSCoW por prazo fixo
+
+Prazo fechado nomeado: a versão do pacote de treino para instituição fechada em quatro semanas contadas da abertura do ciclo de entrega. A data não se move quando o trabalho aperta; quem cede é o escopo, rebaixando ou cortando requisito pelas categorias abaixo. Nenhuma data de cliente, demanda, usuário, métrica ou preço é afirmada como fato: o marco é do próprio produto e a classificação vale para esse prazo.
+Repartição do esforço do prazo, como estimativa de planejamento: Must Have com 55 por cento, no teto de sessenta por cento ou abaixo dele; Should Have com 25 por cento; Could Have com 20 por cento, em torno de vinte por cento como contingência que absorve atraso sem tocar no núcleo. Must Have só entra quando, sem o item, a entrega perde o sentido ou fica ilegal, insegura ou inviável.
+
+#### Must Have, sem o qual a entrega não sai neste prazo
+
+- os três cenários jogáveis, bloqueio em quatro dias, atualização de cadastro e falso suporte, com seis mensagens cada: sem a conversa completa não há treino, só cartaz de aviso.
+- a regra de ouro e o sinal em linguagem simples a cada decisão, com a opção de parar e conferir no canal oficial: é o comportamento que o treino precisa gravar antes do golpe real.
+- a seção se já caiu, com banco pelo número oficial, MED do Pix, troca de senhas, provas e boletim de ocorrência: quem já caiu precisa de caminho prático, não de sermão.
+
+#### Should Have, importante e cortável se o prazo apertar
+
+- placar com pontos, integridade da conta no treino e sinais já vistos: mostra o progresso decisão a decisão e segura a atenção até o fim.
+- recordes guardados só no aparelho, apagáveis na aba de recordes: dá motivo para repetir o treino sem coletar nada de ninguém.
+
+#### Could Have, contingência em torno de vinte por cento do esforço
+
+- áudio das mensagens para quem lê com dificuldade: amplia o público do treino e entra com folga no prazo.
+- cenário novo a partir do próximo alerta oficial de golpe: mantém o treino atual depois da entrega, sem bloquear esta versão.
+
+#### Won't Have this time, exclusão registrada para este prazo
+
+- coleta de nome, telefone ou resultado identificado de quem jogou: dado pessoal destruiria a promessa de treino seguro e local.
+- envio de mensagem real por WhatsApp ou SMS para testar a pessoa: assustar o público com golpe simulado sem consentimento é o oposto do treino.
+
+Item novo que aparecer no meio do prazo entra na fila e não empurra a data: quem cede é o escopo, nunca o prazo nomeado acima. Mudança de categoria só com registro datado nesta seção e motivo escrito, para a exclusão registrada não voltar por conversa informal.
+
+### Pontuação RICE das iniciativas candidatas
+
+O golpe muda de roupa a cada temporada de benefício, e o treino precisa acompanhar sem perder a simplicidade. As candidatas foram ordenadas por proteção de quem recebe o benefício inteiro numa conversa só.
+
+Período nomeado: primeiro trimestre de 2027. Alcance em treinos concluídos estimados no cenário de planejamento: número declarado como estimativa de planejamento para comparar candidatas, nunca métrica de usuário, demanda ou receita afirmada como fato, porque não há medição de uso registrada neste documento. Impacto por pessoa na escala fixa de 3 maciço, 2 alto, 1 médio, 0,5 baixo e 0,25 mínimo. Confiança em 100, 80 ou 50 por cento conforme a evidência da estimativa. Esforço total de produto, design e engenharia em pessoas-mês, com mínimo de meio mês. Fórmula refeita em cada linha: pontuação igual a alcance vezes impacto vezes confiança, dividido pelo esforço.
+
+| Iniciativa candidata | Alcance estimado | Impacto | Confiança | Esforço em pessoas-mês | Pontuação RICE |
+|---|---|---|---|---|---|
+| cenário do falso funcionário que pede foto do cartão e código de confirmação | 800 | 2 | 80 por cento | 1 | 1280 |
+| modo leitura fácil com áudio e fonte grande para baixa visão e pouca leitura | 700 | 2 | 80 por cento | 1,5 | 746,7 |
+| revisão trimestral dos cenários contra alerta oficial novo, com fonte e data | 500 | 1 | 50 por cento | 0,5 | 500 |
+| relatório agregado da turma para a instituição, sem dado de quem jogou | 450 | 1 | 80 por cento | 1 | 360 |
+| versão instalável que funciona sem internet no salão da associação | 600 | 1 | 80 por cento | 1,5 | 320 |
+
+Motivo de cada estimativa, na mesma ordem da tabela:
+
+- cenário do falso funcionário que pede foto do cartão e código de confirmação: cobre a variação que pede código em vez de tela, hoje fora dos três cenários.
+- modo leitura fácil com áudio e fonte grande para baixa visão e pouca leitura: quem mais cai no golpe é quem menos consegue ler a mensagem longa.
+- revisão trimestral dos cenários contra alerta oficial novo, com fonte e data: cenário velho ensina a reconhecer golpe que já mudou de texto.
+- relatório agregado da turma para a instituição, sem dado de quem jogou: a instituição precisa provar que treinou sem vigiar cada pessoa.
+- versão instalável que funciona sem internet no salão da associação: treino que depende de sinal bom não chega onde o golpe chega.
+
+Ordenação resultante: 1º cenário do falso funcionário que pede foto do cartão e código de confirmação (1280); 2º modo leitura fácil com áudio e fonte grande para baixa visão e pouca leitura (746,7); 3º revisão trimestral dos cenários contra alerta oficial novo, com fonte e data (500); 4º relatório agregado da turma para a instituição, sem dado de quem jogou (360); 5º versão instalável que funciona sem internet no salão da associação (320). Limiar de corte deste ciclo: pontuação de 320 ou mais entra no próximo ciclo, o que seleciona 5 de 5 candidatas; abaixo do limiar, a iniciativa fica na fila e só sobe com estimativa nova registrada. A ordem não é regra rígida diante de dependência obrigatória ou item indispensável: item fora da ordem exige motivo escrito e datado nesta seção, e a tabela é reavaliada quando qualquer estimativa mudar.
+
+### OKR do ciclo
+
+O rumo do ciclo é a pessoa reconhecer o pedido de tela compartilhada e parar antes da senha, mesmo sob ameaça de bloqueio. Placar alto com dado coletado reprova tudo.
+
+Ciclo declarado: primeiro trimestre de 2027. Objetivo qualitativo: quem recebe a mensagem do bloqueio para, confere no canal oficial e nunca compartilha a tela dentro do aplicativo do banco.
+Resultados-chave mensuráveis, cada um com valor de partida verificável no estado atual do produto, meta do ciclo e evidência fácil de conferir. Nenhum cliente, demanda ou métrica de uso é inventado como fato: partida é o que o repositório mostra hoje e meta é compromisso de produto, não promessa a terceiro.
+
+- Resultado-chave 1: cenários jogáveis completos, com mensagens e sinais explicados. Partida: 3 cenários com 6 mensagens cada, 18 mensagens no total. Meta: 5 cenários completos, com o sinal nomeado em cada decisão errada. Evidência: contagem dos cenários no repositório e suíte verde no CI.
+- Resultado-chave 2: fontes do golpe e do benefício revisadas dentro da validade declarada. Partida: alerta da Polícia Civil do Piauí de 14/12/2026 e piso de R$ 691 do MDS/Caixa registrados com frescor conferido no CI. Meta: 0 fontes vencidas sem revisão ao longo do ciclo. Evidência: registro de frescor e workflow semanal sem falha por vencimento.
+- Resultado-chave 3: dados pessoais coletados ou enviados durante o treino inteiro. Partida: produto 100 por cento local, sem servidor, conta ou rastreador. Meta: 0 envios e 0 campos de dado pessoal na versão entregue. Evidência: auditoria de rede e de formulário amarrada à versão publicada.
+
+Conferência ao longo do ciclo registrada e datada nesta seção, sem transformar a lista em lista de tarefas: resultado-chave descreve resultado, não atividade. Ao fim do ciclo, nota de 0 a 1 por resultado a partir da evidência, com média em torno de 0,6 a 0,7 tratada como sinal de ambição saudável e nota cheia repetida tratada como meta pouco ambiciosa para o ciclo seguinte. A nota nunca avalia pessoa.
+
+### Mapeamento de histórias do usuário (story mapping, A206)
+
+Pessoa da história: beneficiária que recebe o benefício no celular e tem medo de perder o dinheiro do mês. Começo nomeado: receber a mensagem ameaçando bloquear a conta em quatro dias. Fim nomeado: parar a conversa, conferir no canal oficial e saber o que fazer se já caiu. A espinha dorsal abaixo conta os passos na ordem em que a pessoa os vive, da esquerda para a direita, cada passo com frase curta de verbo e não nome de funcionalidade. Os detalhes pendurados em cada passo vão de cima para baixo, do indispensável ao refinamento, e os cortes horizontais formam fatias de entrega que atravessam a jornada inteira em vez de entregar uma parte perfeita com o resto faltando.
+
+1. Ler a ameaça na conversa:
+   - ver o prazo de quatro dias e o link fictício rotulado.
+   - sentir a pressa que o golpista cria.
+2. Escolher o que fazer:
+   - responder, clicar, compartilhar a tela ou parar e conferir.
+   - ver a consequência de cada escolha na hora.
+3. Entender o sinal do golpe:
+   - ler a explicação em linguagem simples.
+   - guardar a regra de ouro da tela compartilhada.
+4. Repetir até gravar:
+   - jogar o cenário seguinte, mais difícil.
+   - ver os sinais já vistos no placar.
+5. Saber sair se já caiu:
+   - ligar para o banco pelo número oficial.
+   - pedir o MED do Pix e registrar o boletim de ocorrência.
+
+Cortes de entrega, do esqueleto que anda ao refinamento:
+- Esqueleto que anda: um cenário inteiro, da ameaça à regra de ouro, com a opção de parar e conferir sempre visível.
+- Fatia seguinte: os três cenários com placar, sinais vistos e recordes locais.
+- Fatia posterior: áudio, versão sem internet e relatório agregado para a instituição.
+
+Lacuna nomeada no mapa: quem lê com dificuldade ainda depende só do texto; o áudio das mensagens é a lacuna nomeada desta história. Lacuna escrita é trabalho visível na fila, nunca passo escondido da jornada. Quando um passo mudar de lugar ou uma fatia for cortada, o mapa é atualizado nesta seção com data e motivo, e a fatia entregue continua atravessando a história do começo ao fim.
